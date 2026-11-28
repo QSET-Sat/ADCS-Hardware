@@ -2734,14 +2734,15 @@
 				)
 			)
 		)
-		(property "Value" "VBUS_3V3"
-			(at 20.32 22.86 0)
+		(property "Value" "+3V3"
+			(at 22.86 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -3954,14 +3955,15 @@
 				)
 			)
 		)
-		(property "Value" "VBUS_3V3"
-			(at 45.72 116.84 0)
+		(property "Value" "+3V3"
+			(at 48.26 120.6499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -4213,14 +4215,15 @@
 				)
 			)
 		)
-		(property "Value" "VBUS_3V3"
-			(at 45.72 60.96 0)
+		(property "Value" "+3V3"
+			(at 48.26 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
