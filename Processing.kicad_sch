@@ -4003,7 +4003,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 25.4) (xy 173.99 22.86)
+			(xy 182.88 45.72) (xy 182.88 43.18)
 		)
 		(stroke
 			(width 0)
@@ -4562,7 +4562,7 @@
 		(uuid "3f15dafe-8906-4ccd-adb6-e1d31f89cfcb")
 	)
 	(label "MCU_NRST"
-		(at 173.99 25.4 0)
+		(at 182.88 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5214,7 +5214,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_QFP:PQFP-160_28x28mm_P0.65mm"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 202.8952 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -5296,7 +5296,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 342.392 110.49 90)
 			(hide yes)
 			(show_name no)
@@ -5457,7 +5457,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 333.502 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -5539,7 +5539,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 132.842 116.84 90)
 			(hide yes)
 			(show_name no)
@@ -5589,7 +5589,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 148.59 22.86 0)
+		(at 157.48 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5600,7 +5600,7 @@
 		(fields_autoplaced yes)
 		(uuid "0ff3ff22-54b2-4861-89a0-b111729c7019")
 		(property "Reference" "#PWR0115"
-			(at 148.59 29.21 0)
+			(at 157.48 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5611,7 +5611,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 148.59 27.94 0)
+			(at 157.48 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5621,7 +5621,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 148.59 22.86 0)
+			(at 157.48 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5632,7 +5632,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 148.59 22.86 0)
+			(at 157.48 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5643,7 +5643,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 148.59 22.86 0)
+			(at 157.48 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5699,7 +5699,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 374.142 146.05 90)
 			(hide yes)
 			(show_name no)
@@ -6170,7 +6170,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_QFP:PQFP-160_28x28mm_P0.65mm"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 224.79 87.3252 0)
 			(hide yes)
 			(show_name no)
@@ -6409,7 +6409,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 342.392 128.27 90)
 			(hide yes)
 			(show_name no)
@@ -6807,7 +6807,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 367.792 194.31 90)
 			(hide yes)
 			(show_name no)
@@ -6889,7 +6889,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 351.282 173.99 90)
 			(hide yes)
 			(show_name no)
@@ -7125,7 +7125,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 133.35 155.2448 0)
 			(hide yes)
 			(show_name no)
@@ -7363,7 +7363,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 335.28 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -7456,7 +7456,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 171.1452 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -7538,7 +7538,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 351.282 194.31 90)
 			(hide yes)
 			(show_name no)
@@ -7618,7 +7618,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 95.25 104.4448 0)
 			(hide yes)
 			(show_name no)
@@ -7668,7 +7668,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 124.46 22.86 180)
+		(at 133.35 43.18 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7679,7 +7679,7 @@
 		(fields_autoplaced yes)
 		(uuid "6445f98c-43c1-4673-b815-45d09c5f3eec")
 		(property "Reference" "#PWR0113"
-			(at 124.46 19.05 0)
+			(at 133.35 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7690,7 +7690,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 124.46 27.94 0)
+			(at 133.35 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7700,7 +7700,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 124.46 22.86 0)
+			(at 133.35 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7711,7 +7711,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 22.86 0)
+			(at 133.35 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7722,7 +7722,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 124.46 22.86 0)
+			(at 133.35 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7856,7 +7856,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 360.172 128.27 90)
 			(hide yes)
 			(show_name no)
@@ -7938,7 +7938,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 360.172 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -8020,7 +8020,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 88.5952 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -8070,7 +8070,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 160.02 22.86 0)
+		(at 168.91 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8081,7 +8081,7 @@
 		(fields_autoplaced yes)
 		(uuid "77d286e4-1c4d-4f77-9e1e-2324ead5af75")
 		(property "Reference" "TP4"
-			(at 162.56 18.2879 0)
+			(at 171.45 38.6079 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8092,7 +8092,7 @@
 			)
 		)
 		(property "Value" "TP_GND2"
-			(at 162.56 20.8279 0)
+			(at 171.45 41.1479 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8102,8 +8102,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical"
-			(at 165.1 22.86 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 173.99 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8114,7 +8114,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165.1 22.86 0)
+			(at 173.99 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8125,7 +8125,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 160.02 22.86 0)
+			(at 168.91 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8227,7 +8227,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 173.99 22.86 0)
+		(at 182.88 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8238,7 +8238,7 @@
 		(fields_autoplaced yes)
 		(uuid "8dbb45cf-d711-4e5b-bc19-8873c7532c2d")
 		(property "Reference" "TP5"
-			(at 176.53 18.2879 0)
+			(at 185.42 38.6079 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8249,7 +8249,7 @@
 			)
 		)
 		(property "Value" "TP_NRST"
-			(at 176.53 20.8279 0)
+			(at 185.42 41.1479 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8259,8 +8259,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical"
-			(at 179.07 22.86 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 187.96 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8271,7 +8271,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 22.86 0)
+			(at 187.96 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8282,7 +8282,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 173.99 22.86 0)
+			(at 182.88 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8337,7 +8337,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 124.46 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8419,7 +8419,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 346.202 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -8501,7 +8501,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 347.98 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8594,7 +8594,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 358.902 146.05 90)
 			(hide yes)
 			(show_name no)
@@ -8674,7 +8674,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_QFP:PQFP-160_28x28mm_P0.65mm"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 224.79 74.6252 0)
 			(hide yes)
 			(show_name no)
@@ -8724,7 +8724,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 160.02 22.86 0)
+		(at 168.91 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8735,7 +8735,7 @@
 		(fields_autoplaced yes)
 		(uuid "9e252465-e7bb-4390-97c5-44e474201226")
 		(property "Reference" "#PWR0116"
-			(at 160.02 29.21 0)
+			(at 168.91 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8746,7 +8746,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 160.02 27.94 0)
+			(at 168.91 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8756,7 +8756,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 160.02 22.86 0)
+			(at 168.91 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8767,7 +8767,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 22.86 0)
+			(at 168.91 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8778,7 +8778,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 160.02 22.86 0)
+			(at 168.91 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8834,7 +8834,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 342.392 146.05 90)
 			(hide yes)
 			(show_name no)
@@ -8916,7 +8916,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_QFP:PQFP-160_28x28mm_P0.65mm"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 215.5952 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -8995,7 +8995,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 133.35 164.1348 0)
 			(hide yes)
 			(show_name no)
@@ -9045,7 +9045,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 148.59 22.86 0)
+		(at 157.48 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9056,7 +9056,7 @@
 		(fields_autoplaced yes)
 		(uuid "abbda127-6a53-4800-ac7e-399f2f6774d9")
 		(property "Reference" "TP3"
-			(at 151.13 18.2879 0)
+			(at 160.02 38.6079 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9067,7 +9067,7 @@
 			)
 		)
 		(property "Value" "TP_GND"
-			(at 151.13 20.8279 0)
+			(at 160.02 41.1479 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9077,8 +9077,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical"
-			(at 153.67 22.86 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 162.56 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9089,7 +9089,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 22.86 0)
+			(at 162.56 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9100,7 +9100,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 148.59 22.86 0)
+			(at 157.48 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9124,7 +9124,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 137.16 22.86 180)
+		(at 146.05 43.18 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9135,7 +9135,7 @@
 		(fields_autoplaced yes)
 		(uuid "aec1aa20-a7fb-496d-9aa5-7c89e529464d")
 		(property "Reference" "#PWR0114"
-			(at 137.16 19.05 0)
+			(at 146.05 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9146,7 +9146,7 @@
 			)
 		)
 		(property "Value" "VBUS_5V"
-			(at 137.16 27.94 0)
+			(at 146.05 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9156,7 +9156,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 137.16 22.86 0)
+			(at 146.05 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9167,7 +9167,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 22.86 0)
+			(at 146.05 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9178,7 +9178,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 137.16 22.86 0)
+			(at 146.05 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9358,7 +9358,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 137.16 22.86 0)
+		(at 146.05 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9369,7 +9369,7 @@
 		(fields_autoplaced yes)
 		(uuid "ba1d8640-6455-4b3d-bc4d-fe2d7f591f4c")
 		(property "Reference" "TP2"
-			(at 139.7 18.2879 0)
+			(at 148.59 38.6079 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9380,7 +9380,7 @@
 			)
 		)
 		(property "Value" "TP_5V"
-			(at 139.7 20.8279 0)
+			(at 148.59 41.1479 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9390,8 +9390,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical"
-			(at 142.24 22.86 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 151.13 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9402,7 +9402,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 22.86 0)
+			(at 151.13 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9413,7 +9413,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 137.16 22.86 0)
+			(at 146.05 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9469,7 +9469,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 374.142 128.27 90)
 			(hide yes)
 			(show_name no)
@@ -9941,7 +9941,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 70.8152 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -10023,7 +10023,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 103.8352 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -10611,7 +10611,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 374.142 110.49 90)
 			(hide yes)
 			(show_name no)
@@ -10693,7 +10693,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 361.95 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -11100,7 +11100,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 95.25 113.3348 0)
 			(hide yes)
 			(show_name no)
@@ -11340,7 +11340,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 360.172 110.49 90)
 			(hide yes)
 			(show_name no)
@@ -11390,7 +11390,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 124.46 22.86 0)
+		(at 133.35 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11401,7 +11401,7 @@
 		(fields_autoplaced yes)
 		(uuid "fcf7d81c-73b3-477c-b62b-95ebf2ddda45")
 		(property "Reference" "TP1"
-			(at 127 18.2879 0)
+			(at 135.89 38.6079 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11412,7 +11412,7 @@
 			)
 		)
 		(property "Value" "TP_3V3"
-			(at 127 20.8279 0)
+			(at 135.89 41.1479 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11422,8 +11422,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical"
-			(at 129.54 22.86 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 138.43 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11434,7 +11434,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 22.86 0)
+			(at 138.43 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11445,7 +11445,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 124.46 22.86 0)
+			(at 133.35 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11501,7 +11501,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 53.0352 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -11583,7 +11583,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 367.792 173.99 90)
 			(hide yes)
 			(show_name no)
