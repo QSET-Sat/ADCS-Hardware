@@ -2853,7 +2853,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7k"
+		(property "Value" "2.2k"
 			(at 25.146 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3016,7 +3016,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7k"
+		(property "Value" "2.2k"
 			(at 32.766 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -4832,7 +4832,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50mΩ 1% <50ppm/°C"
 			(at 239.776 62.738 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5019,7 +5019,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "432k"
 			(at 43.18 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5363,8 +5363,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
-			(at 158.75 62.23 90)
+		(property "Value" "50mΩ 1% <50ppm/°C"
+			(at 158.242 51.816 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5524,7 +5524,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "6.65k"
 			(at 128.27 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5606,7 +5606,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "16.9k"
 			(at 121.92 120.6499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5688,7 +5688,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "22.1k"
 			(at 43.18 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5768,8 +5768,8 @@
 				)
 			)
 		)
-		(property "Value" "R"
-			(at 199.39 62.738 90)
+		(property "Value" "50mΩ 1% <50ppm/°C"
+			(at 198.882 54.102 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6164,7 +6164,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 121.92 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6246,7 +6246,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "20.0k"
 			(at 43.18 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6328,7 +6328,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 120.65 39.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6793,7 +6793,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "29.4k"
 			(at 114.3 120.6499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6875,7 +6875,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "44.2k"
 			(at 114.3 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6957,7 +6957,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "3.65k"
 			(at 128.27 120.6499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7039,7 +7039,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 120.65 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7121,7 +7121,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 128.27 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7203,7 +7203,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "100k"
 			(at 43.18 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7673,7 +7673,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 128.27 39.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7912,7 +7912,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "100k"
 			(at 43.18 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8150,7 +8150,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 113.03 39.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8314,7 +8314,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "243k"
 			(at 43.18 39.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8502,7 +8502,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 113.03 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
